@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+:root { color-scheme: dark; }
+body { @apply min-h-screen bg-[#101318] text-slate-100; }
+h2 { @apply text-sm font-semibold; }
+.brand { @apply rounded-lg bg-emerald-300 px-2.5 py-1.5 font-mono text-sm font-bold text-slate-950; }
+.panel { @apply rounded-xl border border-slate-700/80 bg-[#181d25]; }
+button { @apply cursor-pointer rounded-md border border-slate-600 bg-slate-800 px-3 py-2 text-sm font-medium hover:bg-slate-700 disabled:cursor-not-allowed disabled:opacity-50; }
+button[aria-current="true"] { @apply border-emerald-300 text-emerald-300; }
+.primary { @apply border-emerald-300 bg-emerald-300 font-semibold text-slate-950 hover:bg-emerald-200; }
+.link { @apply border-transparent bg-transparent px-0 text-left text-emerald-300 hover:bg-transparent hover:underline; }
+label { @apply grid gap-1.5 text-xs font-medium text-slate-300; }
+input, select, textarea { @apply min-w-0 rounded-md border border-slate-600 bg-[#101318] px-2.5 py-2 text-sm text-slate-100; }
+textarea { @apply resize-y font-mono; }
+pre { @apply mt-1 min-h-16 max-h-60 overflow-auto whitespace-pre-wrap break-words rounded-md bg-[#101318] p-2.5 text-xs text-slate-200; }
